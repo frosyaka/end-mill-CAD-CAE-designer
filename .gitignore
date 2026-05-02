@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.bak
+TestResults/
